@@ -1,0 +1,12 @@
+FastAPI
+uvicorn
+SQLAlchemy
+alembic
+pydantic
+celery
+redis
+python-jose
+email-validator
+httpx
+pytest
+pytest-asyncio
